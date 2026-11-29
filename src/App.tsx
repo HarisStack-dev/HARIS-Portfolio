@@ -75,7 +75,7 @@ const CONTACT_CHANNELS: ContactChannel[] = [
   },
 ];
 
-const PORTRAIT_PHOTO_SRC = '/assets/aistudio/port_folo_22b07a24.jpeg';
+const PORTRAIT_PHOTO_SRC = `${import.meta.env.BASE_URL}assets/aistudio/port_folo_22b07a24.jpeg`;
 
 const TAPE_SEGMENTS_PRIMARY = [
   {tag: 'HTML', label: 'HyperText Markup Language'},
