@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/HARIS-Portfolio/',
     plugins: [
       react(),
       tailwindcss(),
@@ -42,3 +43,4 @@ export default defineConfig(() => {
     },
   };
 });
+
